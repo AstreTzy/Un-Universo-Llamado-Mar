@@ -1,0 +1,67 @@
+
+/* REPRODUCTOR MUSICAL · UN UNIVERSO LLAMADO MAR */
+.music-invitation{
+  padding: 42px 8vw 55px;
+  text-align: center;
+  background: radial-gradient(ellipse at 50% 40%, #294238 0, #172825 48%, #101d20 100%);
+  border-top: 1px solid #ffffff12;
+  border-bottom: 1px solid #ffffff12;
+}
+.music-invitation .eyebrow{
+  margin: 0 0 12px;
+}
+.music-invitation h2{
+  font-family: "Cormorant Garamond", serif;
+  font-size: clamp(32px, 4vw, 46px);
+  font-weight: 400;
+  line-height: 1.08;
+  margin: 0 0 12px;
+  color: #e9e7dc;
+}
+.music-invitation h2 em{
+  color: #d5b77f;
+  font-weight: 400;
+}
+.music-invitation p:not(.eyebrow){
+  max-width: 480px;
+  margin: 0 auto;
+  color: #b7c2b9;
+  font-size: 12px;
+}
+.music-button{
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 13px;
+  min-width: 245px;
+  margin-top: 23px;
+  padding: 14px 22px;
+  border: 1px solid #c7ad7b;
+  background: #1c302c;
+  color: #e8d4ad;
+  font: inherit;
+  font-size: 10px;
+  letter-spacing: .09em;
+  cursor: pointer;
+  transition: background .3s, color .3s, transform .3s, box-shadow .3s;
+}
+.music-button:hover,
+.music-button:focus-visible{
+  background: #d1b47d;
+  color: #172522;
+  transform: translateY(-3px);
+  box-shadow: 0 8px 25px #0003;
+  outline: none;
+}
+.music-button-icon{
+  font-size: 17px;
+  line-height: 1;
+}
+.music-button[aria-pressed="true"]{
+  background: #d1b47d;
+  color: #172522;
+}
+@media(max-width:760px){
+  .music-invitation{padding: 35px 8vw 42px}
+  .music-button{width: min(100%, 290px)}
+}
