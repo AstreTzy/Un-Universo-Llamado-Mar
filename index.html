@@ -142,7 +142,29 @@
   <footer><span>✳ UN UNIVERSO LLAMADO MAR</span><span>Hecho de curiosidad, naturaleza y cariño.</span><a href="#inicio">Volver al inicio ↑</a></footer>
 
   <div class="modal" id="letter-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden><div class="modal-card"><button class="modal-close" id="close-letter" aria-label="Cerrar">×</button><p class="eyebrow">UNAS PALABRAS PARA TI</p><h2 id="modal-title">Querida Mar:</h2><p>Me gusta pensar que el mundo está lleno de pequeños milagros que a veces pasan desapercibidos: una semilla que encuentra su camino hacia la luz, el mar que cambia sin dejar de ser mar, una especie que aún no conocemos esperando ser descubierta.</p><p>Quizá por eso me parece tan bonito que te guste aprender sobre la vida y la naturaleza. Hay algo especial en mirar el mundo con curiosidad, en detenerse a observar y en encontrar preguntas donde otros solo ven costumbre.</p><p>Ojalá este pequeño universo te recuerde que siempre habrá algo nuevo por descubrir. Y que, entre tantas maravillas, también puede ser bonito coincidir.</p><p class="signature">Con cariño,<br>alguien que disfruta conocerte.</p></div></div>
-  <div class="toast" id="toast" role="status" aria-live="polite"></div>
-  <script src="script.js"></script>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<!-- Música de fondo -->
+<audio id="musicaFondo" loop preload="auto">
+  <source src="./musica.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+  const musicaFondo = document.getElementById("musicaFondo");
+  musicaFondo.volume = 0.35;
+
+  function iniciarMusica() {
+    musicaFondo.play().catch(error => {
+      console.log("Error al reproducir la música:", error);
+    });
+  }
+
+  window.addEventListener("load", iniciarMusica);
+
+  document.addEventListener("click", iniciarMusica, { once: true });
+  document.addEventListener("touchstart", iniciarMusica, { once: true });
+</script>
+
+<script src="script.js"></script>
 </body>
 </html>
