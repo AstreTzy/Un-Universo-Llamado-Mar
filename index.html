@@ -52,7 +52,32 @@
       </div>
       <div class="fact-panel" id="plant-note" aria-live="polite">Selecciona una ilustración para abrir una pequeña ventana al mundo vegetal.</div>
     </section>
+  <!-- MÚSICA DE FONDO PARA MAR -->
+  <audio id="musicaFondo" autoplay loop preload="auto">
+    <source src="musica.mp3" type="audio/mpeg">
+  </audio>
 
+  <script>
+    const musicaFondo = document.getElementById("musicaFondo");
+    musicaFondo.volume = 0.35;
+
+    window.addEventListener("load", () => {
+      musicaFondo.play().catch(() => {
+        const iniciarMusica = () => {
+          musicaFondo.play();
+          document.removeEventListener("click", iniciarMusica);
+          document.removeEventListener("touchstart", iniciarMusica);
+        };
+
+        document.addEventListener("click", iniciarMusica);
+        document.addEventListener("touchstart", iniciarMusica);
+      });
+    });
+  </script>
+
+  <script src="script.js"></script>
+</body>
+</html>
     <section class="biology section-wrap" id="vida">
       <div class="biology-image reveal"><div class="specimen-label">ATLAS NATURAL · N.º 014<br><strong>LEPIDOPTERA</strong><br>Un instante de transformación</div><div class="butterfly">✧</div></div>
       <div class="biology-copy reveal"><p class="eyebrow">LOS SECRETOS DE LA VIDA</p><h2>La vida es una<br><em>obra extraordinaria.</em></h2><p>Desde una célula que se divide hasta un ecosistema que respira en equilibrio, la biología nos recuerda que lo asombroso no siempre está lejos: a veces cabe en una gota de agua.</p>
@@ -72,7 +97,28 @@
       <div class="book-list" id="book-list"><p class="empty-books">Todavía no hay libros guardados. Tu próxima lectura puede comenzar aquí.</p></div>
       <p class="small-note">Los archivos se guardan en el almacenamiento local de este navegador; no se suben a internet ni se sincronizan con otros dispositivos.</p>
     </section>
+  <!-- MÚSICA DE FONDO PARA MAR -->
+  <audio id="musicaFondo" autoplay loop preload="auto">
+    <source src="musica.mp3" type="audio/mpeg">
+  </audio>
 
+  <script>
+    const musicaFondo = document.getElementById("musicaFondo");
+    musicaFondo.volume = 0.35;
+
+    window.addEventListener("load", () => {
+      musicaFondo.play().catch(() => {
+        const iniciarMusica = () => {
+          musicaFondo.play();
+          document.removeEventListener("click", iniciarMusica);
+          document.removeEventListener("touchstart", iniciarMusica);
+        };
+
+        document.addEventListener("click", iniciarMusica);
+        document.addEventListener("touchstart", iniciarMusica);
+      });
+    });
+  </script>
 
     <section class="food section-wrap" id="cocina">
       <div class="section-heading reveal"><div><p class="eyebrow">UN ESPACIO PARA CREAR · COCINA</p><h2>El arte de los <em>sabores</em></h2></div><p>Un lugar para sus creaciones.<br>Sabores, colores y pequeños detalles.</p></div>
