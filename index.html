@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#130d14">
+  <meta name="description" content="Una pequeña biblioteca hecha con cariño.">
+  <title>Mi Biblioteca de Amor ♡</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="petal-layer" id="petalLayer" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <a class="brand" href="#inicio" aria-label="Ir al inicio">
+      <span class="brand-mark">✿</span>
+      <span>Mi Biblioteca <em>de Amor</em></span>
+    </a>
+    <button class="music-toggle" id="musicToggle" type="button" aria-pressed="false" title="Activar o desactivar música">
+      <span id="musicIcon">♫</span><span id="musicLabel">Ambiente</span>
+    </button>
+  </header>
+
+  <main>
+    <section class="welcome section" id="inicio">
+      <div class="eyebrow"><span></span> UN RINCÓN HECHO PARA TI <span></span></div>
+      <div class="flower-orbit" aria-hidden="true">
+        <span class="orbit orbit-one">✧</span>
+        <span class="orbit orbit-two">♡</span>
+        <span class="orbit orbit-three">✿</span>
+        <span class="main-flower">🌷</span>
+      </div>
+      <p class="welcome-small">Cada página, un suspiro por ti</p>
+      <h1>Hay historias que<br><i>merecen un lugar especial.</i></h1>
+      <p class="intro">Y esta pequeña biblioteca nació para guardar algunas de ellas.</p>
+
+      <div class="quote-card" aria-live="polite">
+        <span class="quote-mark">“</span>
+        <p id="welcomeQuote">No necesito un libro de fantasía cuando la magia existe en tu sonrisa.</p>
+        <span class="quote-author">— Tuyo, siempre</span>
+        <button class="quote-refresh" id="newQuote" type="button">Otra frase <span>↻</span></button>
+      </div>
+
+      <a class="primary-button" href="#biblioteca">Entrar a la biblioteca <span>✧</span></a>
+      <div class="scroll-note">DESLIZA DESPACIO <span>↓</span></div>
+    </section>
+
+    <section class="library section" id="biblioteca">
+      <div class="section-heading">
+        <p class="eyebrow">UN UNIVERSO ENTRE PÁGINAS</p>
+        <h2>Tu biblioteca <i>personal</i></h2>
+        <p class="section-subtitle">Cada libro puede convertirse en un pequeño viaje.</p>
+      </div>
+
+      <div class="library-tools">
+        <label class="search-box">
+          <span>⌕</span>
+          <input id="searchInput" type="search" placeholder="Buscar entre tus libros..." aria-label="Buscar libros">
+        </label>
+        <label class="import-button">
+          <span>＋</span> Importar
+          <input id="fileInput" type="file" accept=".pdf,.epub,application/pdf,application/epub+zip" multiple hidden>
+        </label>
+      </div>
+
+      <nav class="filters" aria-label="Filtrar libros">
+        <button class="filter active" data-filter="all" type="button">Todos</button>
+        <button class="filter" data-filter="favorite" type="button">♡ Favoritos</button>
+        <button class="filter" data-filter="pdf" type="button">PDF</button>
+        <button class="filter" data-filter="epub" type="button">EPUB</button>
+      </nav>
+
+      <div class="library-stats">
+        <span>📚 <b id="bookCount">0</b> libros</span>
+        <span>♡ <b id="favoriteCount">0</b> favoritos</span>
+        <span>✧ <b id="readCount">0</b> abiertos</span>
+      </div>
+
+      <div class="book-grid" id="bookGrid">
+        <div class="empty-state" id="emptyState">
+          <span class="empty-rose">🌹</span>
+          <h3>Tu biblioteca espera su primer libro</h3>
+          <p>Toca «Importar» para comenzar esta historia.</p>
+        </div>
+      </div>
+      <p class="privacy-note">Tus libros se seleccionan desde tu dispositivo. Esta página no los sube a internet.</p>
+    </section>
+
+    <section class="surprise section" id="sorpresa">
+      <div class="surprise-card">
+        <span class="surprise-icon">💌</span>
+        <p class="eyebrow">UNA PEQUEÑA SORPRESA</p>
+        <h2>Hay algo que<br><i>quiero decirte...</i></h2>
+        <p class="surprise-copy">A veces, las palabras más bonitas esperan dentro de un sobre.</p>
+        <button class="primary-button" id="openLetter" type="button">Abrir mi carta <span>♡</span></button>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <span>Hecho con cariño, para alguien especial.</span>
+    <span class="footer-heart">♡</span>
+  </footer>
+
+  <div class="modal-backdrop" id="letterModal" role="dialog" aria-modal="true" aria-labelledby="letterTitle" hidden>
+    <div class="letter-modal">
+      <button class="modal-close" id="closeLetter" type="button" aria-label="Cerrar carta">×</button>
+      <div class="letter-flower">🌷</div>
+      <p class="eyebrow">PARA TI</p>
+      <h2 id="letterTitle">Unas palabras...</h2>
+      <p class="letter-text">No sé cuántas páginas tendrá nuestra historia, ni qué palabras encontraremos en el camino. Pero me gusta la idea de descubrirla sin prisa, disfrutando cada conversación, cada sonrisa y cada instante que la vida nos permita compartir.</p>
+      <p class="letter-signature">Con cariño, siempre. ♡</p>
+      <p class="letter-hint">Puedes editar esta carta en el archivo <b>index.html</b>.</p>
+    </div>
+  </div>
+</body>
+</html>
